@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jinder Jobs: swipe to your next job</title>
+<meta name="description" content="Real jobs from many sources in one swipe deck. Swipe right to apply, up to super apply with a note, left to reject. Get a blue tick when we verify you.">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="nav">
+  <a class="brand" href="/"><span class="logo">J</span> Jinder Jobs</a>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#how">How it works</a>
+    <a href="/privacy">Privacy</a>
+    <a class="pill" id="open-app" href="/app/" hidden>Open web app</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="copy reveal">
+      <p class="eyebrow">Real jobs. Real people.</p>
+      <h1>Swipe to your<br><span class="grad">next job.</span></h1>
+      <p class="lead">Every job from many job sites, in one deck. Swipe right to apply, up to super apply with a note to the employer, left to skip. Chefs, drivers, electricians, carers, cleaners, office and tech.</p>
+      <div class="stats" id="stats" hidden>
+        <div><b id="n-jobs">0</b><span>live jobs</span></div>
+        <div><b id="n-src">0</b><span>job sources</span></div>
+        <div><b>3</b><span>languages and more</span></div>
+      </div>
+      <div class="cta">
+        <a class="btn" id="cta-app" href="/app/" hidden>Open the web app</a>
+        <a class="btn ghost" id="cta-play" href="#" hidden>Get it on Google Play</a>
+      </div>
+    </div>
+
+    <div class="stage reveal" aria-hidden="true">
+      <div class="glow"></div>
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="deck" id="deck"></div>
+        <div class="dock"><span class="b no">✕</span><span class="b sup">★</span><span class="b yes">✓</span></div>
+        <div class="toast" id="toast"></div>
+      </div>
+      <div class="orbit o1">Applied ✓</div>
+      <div class="orbit o2">★ Super apply</div>
+      <div class="orbit o3">Verified <i class="tick">✔</i></div>
+    </div>
+  </section>
+
+  <section class="marquee" aria-label="Job sources"><div class="track" id="track"></div></section>
+
+  <section id="features" class="features">
+    <h2 class="reveal">Built to get you hired, not to waste your time</h2>
+    <div class="grid">
+      <article class="card reveal"><i>→</i><h3>Swipe to apply</h3><p>One swipe applies. Your profile goes with it, so you never fill the same form twice.</p></article>
+      <article class="card reveal"><i>★</i><h3>Super apply</h3><p>Three a day. Swipe up and tell the employer in a few lines why you are the best fit.</p></article>
+      <article class="card reveal"><i class="tick">✔</i><h3>Blue tick</h3><p>Add your LinkedIn and we check it by hand. Verified people get a blue tick on their profile.</p></article>
+      <article class="card reveal"><i>⌁</i><h3>All the jobs</h3><p>Hundreds of live jobs from many sources. The best matches for you come first, nothing is hidden.</p></article>
+      <article class="card reveal"><i>◔</i><h3>Alerts that matter</h3><p>Job alerts and news straight to your phone. Switch them off any time in your profile.</p></article>
+      <article class="card reveal"><i>文</i><h3>Your language</h3><p>English, Español, हिन्दी and more, with right-to-left support.</p></article>
+    </div>
+  </section>
+
+  <section id="how" class="how">
+    <h2 class="reveal">How it works</h2>
+    <ol>
+      <li class="reveal"><b>1</b><div><h3>Tell us what you do</h3><p>Your trade, your city, your pay. It takes a minute.</p></div></li>
+      <li class="reveal"><b>2</b><div><h3>Swipe the deck</h3><p>Right to apply, up to super apply, left to reject, down to look later. Tap a card to see everything.</p></div></li>
+      <li class="reveal"><b>3</b><div><h3>Get verified, get noticed</h3><p>Verified profiles stand out. Employers see why you are a fit.</p></div></li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+  <span>© <span id="yr"></span> Jinder Jobs</span>
+  <a href="/privacy">Privacy policy</a>
+</footer>
+<script src="/site.js"></script>
+</body>
+</html>

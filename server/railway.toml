@@ -1,0 +1,11 @@
+# Railway deployment configuration for the production API service.
+[build]
+builder = "nixpacks"
+buildCommand = "npm ci && npm run build"
+
+[deploy]
+startCommand = "node dist/index.js"
+healthcheckPath = "/api/jobs"
+healthcheckTimeout = 60
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 3

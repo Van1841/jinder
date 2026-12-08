@@ -1,0 +1,14 @@
+# Local Postgres for development only. The password here is a throwaway: use your host's own credentials in production.
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: kaamly
+      POSTGRES_PASSWORD: kaamly_dev
+      POSTGRES_DB: kaamly
+    ports:
+      - '127.0.0.1:5432:5432'
+    volumes:
+      - kaamly-pg:/var/lib/postgresql/data
+volumes:
+  kaamly-pg:

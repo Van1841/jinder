@@ -1,0 +1,53 @@
+Postgres connected: applications are saved to the database.
+ADMIN_PASSWORD is short. Use at least 12 characters.
+Real jobs from: Remotive, Arbeitnow, Remote OK, Jobicy, We Work Remotely, Working Nomads, Himalayas (refreshed on a timer, served from cache)
+Jinder Jobs server listening on http://0.0.0.0:8787
+No GEMINI_API_KEY set: AI routes will return 503 and the app will use built-in text.
+Admin page: http://localhost:8787/admin (this computer only)
+Email outreach disabled (no RESEND_API_KEY).
+POST /api/admin/app-login 200 21ms
+POST /api/auth/login 401 136ms
+POST /api/auth/login 401 98ms
+POST /api/admin/app-login 200 2ms
+GET /admin/enter 303 4ms
+GET /admin 200 2ms
+GET /admin.js 200 1ms
+GET /api/admin/overview 200 51ms
+GET /favicon.ico 404 4ms
+POST /api/auth/login 401 122ms
+POST /api/admin/app-login 200 1ms
+GET /admin/enter 303 2ms
+GET /admin 200 1ms
+GET /admin.js 200 1ms
+GET /api/admin/overview 200 28ms
+GET /api/admin/overview 200 31ms
+GET /api/admin/verifications 200 7ms
+GET /api/admin/overview 200 25ms
+GET /api/admin/db/applications 200 5ms
+GET /api/admin/overview 200 24ms
+GET /api/admin/applications 200 3ms
+GET /api/admin/overview 200 42ms
+GET /api/admin/applications 200 1ms
+GET /api/admin/overview 200 53ms
+GET /api/admin/applications 200 1ms
+GET /api/admin/overview 200 27ms
+GET /api/admin/applications 200 1ms
+GET /api/admin/overview 200 37ms
+GET /api/admin/applications 200 1ms
+GET /api/admin/overview 200 35ms
+GET /api/admin/applications 200 1ms
+GET /api/admin/overview 200 39ms
+GET /api/admin/applications 200 1ms
+GET /api/admin/overview 200 65ms
+GET /api/admin/applications 200 2ms
+GET /api/admin/overview 200 80ms
+GET /api/admin/applications 200 1ms
+GET /api/admin/overview 200 116ms
+GET /api/admin/overview 200 20ms
+GET /api/admin/overview 200 53ms
+GET /api/admin/overview 200 50ms
+GET /api/admin/overview 200 44ms
+GET /api/admin/overview 200 49ms
+[jobs] Remotive: 16 jobs
+[jobs] Remote OK: 100 jobs
+[jobs] Arbeitnow: 600 jobs
